@@ -1,7 +1,7 @@
 class Solution {
   public:
     int maxFruits(vector<int>& arr, int m) {
-        // code here
+        
         int n = arr.size();
         for(int i = 1; i < n; i++){
             arr[i] = arr[i - 1] + arr[i];
